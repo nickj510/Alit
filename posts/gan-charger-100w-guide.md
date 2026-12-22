@@ -3,7 +3,7 @@ title: 100W 이상 GaN 멀티 충전기 고르는 기준 4가지 (맥북·아이
 description: 노트북과 스마트폰을 동시에 충전할 때 발열과 출력 저하를 피하는 GaN 충전기 선택 기준과 주요 스펙 비교
 category: IT·노트북
 date: 2026-12-19
-coupang_url: https://link.coupang.com/a/PARTNERS_LINK_100W_GAN
+coupang_url: https://link.coupang.com/a/jF9WqYu26C
 coupang_label: 쿠팡에서 100W GaN 충전기 비교하기
 ---
 

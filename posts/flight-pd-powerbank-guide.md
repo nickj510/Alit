@@ -3,7 +3,7 @@ title: 기내 반입 가능한 대용량 PD 보조배터리 3가지 기준 (출�
 description: 항공기 기내 반입 규정(Wh 계산법)부터 노트북 충전 가능한 PD 출력까지 한 번에 정리한 보조배터리 선택법
 category: 생활·여행템
 date: 2026-12-17
-coupang_url: https://link.coupang.com/a/PARTNERS_LINK_POWERBANK
+coupang_url: https://link.coupang.com/a/jF92k9ioE0
 coupang_label: 쿠팡에서 기내반입 PD 보조배터리 보기
 ---
 

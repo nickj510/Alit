@@ -3,7 +3,7 @@ title: 침실용 가습기·공기청정기 고를 때 꼭 봐야 하는 소음�
 description: 스펙표의 최대 풍량이 아니라 취침 모드 dB, 필터 교체 비용, 세척 편의성으로 고르는 침실 가전 체크리스트
 category: 생활가전
 date: 2026-12-18
-coupang_url: https://link.coupang.com/a/PARTNERS_LINK_HUMIDIFIER
+coupang_url: https://link.coupang.com/a/jF9ZOO2i9k
 coupang_label: 쿠팡에서 저소음 침실 가습기 보기
 ---
 
